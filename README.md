@@ -21,6 +21,12 @@ JSON over stdin/stdout. This plugin is only the client half:
 The engine bundle is copied into the plugin's resources at build time from the
 sibling VS Code repo checkout (`sidecarDist` in `gradle.properties`).
 
+The model catalogue is therefore shared rather than duplicated in Kotlin. A
+fresh VS Code engine build carries the generated Kimi frontier models — Kimi K3,
+K2.7 Code, K2.7 Code HighSpeed, and K2.6 — into the IntelliJ plugin. Set
+`MOONSHOT_API_KEY` in the IDE's environment and select a Kimi model id or
+`provider:kimi`; the spawned sidecar inherits the key.
+
 ## Requirements
 
 - JDK 21
